@@ -51,11 +51,18 @@ nav{
   border-radius: 50%;
   overflow: hidden;
   padding: 5px;
-  box-shadow: 0 0 35px #1b4dba;
+  box-shadow: 0 0 35px #168ff5;
 }
 .profile img{
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
+}
+.homes-content p{
+  font-weight: bold;
+  font-size: 1rem;
+  font-style: italic;
+  margin-bottom: 20px;
+
 }
