@@ -74,11 +74,11 @@ span{
   color: #1d8ec2;
 }
 .t-contact, .t-skills, .t-about{
-  background-color: #191fc4cc;
+  background-color: #1117bdcc;
   color: white;
   padding: 10px 20px;
   text-decoration: none;
-  border-radius: 5px;
+  border-radius: 50px;
   transition: background-color 0.3s;
 }
 .t-skills:hover , .t-contact:hover, .t-about:hover{
