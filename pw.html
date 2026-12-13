@@ -8,19 +8,19 @@
     <title>personal website</title>
     <link rel="stylesheet" href="pw.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+    <script type="text/javascript" src="pw.js" defer></script>
   </head>
   <body>
     <header>
       <nav>
         <div class="logo">Chalachew.</div>
         <ul class="nav-links">
-          <li><a href="#home" id="h">Home</a></li>
-          <li><a href="#about" id="a">About</a></li>
-          <li><a href="#education" id="E">Education</a></li>
-          <li><a href="#skills" id="s">skills</a></li>
-          <li><a href="#projects" id="p">projects</a></li>
-          <li><a href="#contact" id="c">contact</a></li>
+          <li><a href="#home" id="ho">Home</a></li>
+          <li><a href="#about" id="ab">About</a></li>
+          <li><a href="#education" id="ed">Education</a></li>
+          <li><a href="#skills" id="sk">Skills</a></li>
+          <li><a href="#projects" id="pr">Projects</a></li>
+          <li><a href="#contact" id="co">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -151,18 +151,22 @@
       <h2>My Projects</h2>
       <div class="projects-grid">
        <div class="e-projects">
-         <img src="calculator.png" alt="Calculator project">
-         <p> I am currently practicing programming by building small projects such as a calculator and a bus booking system.</p>
+         <img src="calculator.png" alt="ATM system">
+         <p>clear and well UI ethio ATM SYSTEM in many languages</p>
+        </div>
+        <div class="e-projects">
+         <img src="railway.png" alt="railway ticket Booking system">
+         <p>this system make easy the booking system of railway ticket by show all necessary information ,like available seat, available railway, time.</p>
         </div>
       </div>
     </section>
     
     <section class="contact" id="contact">
-      <h2>Contact</h2>
-      <form action="#" method="post" id="contact-form">
-        <input type="text" name="name" placeholder="your name" required>
-        <input type="email" name="email" placeholder="your Email" required>
-        <textarea name="message" placeholder="your message" required></textarea>
+      <h2>Contact Me</h2>
+      <form action="#" method="post" id="contact-form" onsubmit="return validateForm()">
+        <input type="text" name="name" id="name" placeholder="your name">
+        <input type="email" name="email" id="email" placeholder="your Email">
+        <textarea name="message" id="message" placeholder="your message"></textarea>
         <button type="submit" id="submit">send your message</button>
       </form>
     </section>
@@ -171,6 +175,5 @@
       <a href="#home" id="scroll">go to up ^</a>
       <p>>> Email me via chalachewalebel015@gmail.com.</p>
     </footer>
-   <script type="text/javascript" src="pw.js"></script>
   </body>
 </html>

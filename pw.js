@@ -1,53 +1,37 @@
-let home=document.getElementById("ho");
-let homeT=document.getElementById("home");
-home.addEventListener("click", function(event){
-    event.preventDefault();
+function validateForm(){
+let name=document.getElementById("name").value.trim();
+if(name === ""){
+    alert("please enter your name");
+    return false;
+}
+else if(name.length < 2 || name.length > 100){
+    alert("please enter valid name, the name is between two and one hundred characters");
+    return false;
+}
+let email=document.getElementById("email").value.trim();
+let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+if(email === ""){
+    alert("please enter your email");
+    return false;
+}
+else if(!emailPattern.test(email)){
+    alert("please enter your valid email");
+    return false;
+}
+let message=document.getElementById("message").value.trim();
+if(message === ""){
+    alert("please enter your message");
+    return false;
+}
+return true;
+}
 
-    homeT.scrollIntoView({
-        behavior: "smooth"});
-});
-
-let about=document.getElementById("ab");
-let aboutT=document.getElementById("about");
-about.addEventListener("click", function(event){
-    event.preventDefault();
-    
-    aboutT.scrollIntoView({
-        behavior: "smooth"});
-});
-
-let education=document.getElementById("ed");
-let educationT=document.getElementById("education");
-education.addEventListener("click", function(event){
-    event.preventDefault();
-    
-    educationT.scrollIntoView({
-        behavior: "smooth"});
-});
-
-let skill=document.getElementById("sk");
-let skillT=document.getElementById("skills");
-skill.addEventListener("click", function(event){
-    event.preventDefault();
-    
-    skillT.scrollIntoView({
-        behavior: "smooth"});
-});
-
-let project=document.getElementById("pr");
-let projectT=document.getElementById("projects");
-project.addEventListener("click", function(event){
-    event.preventDefault();
-    
-    projectT.scrollIntoView({
-        behavior: "smooth"});
-});
-
-let contact=document.getElementById("co");
-let contactT=document.getElementById("contact");
-contact.addEventListener("click", function(event){
-    event.preventDefault();
-    
-    contactT.scrollIntoView({
-        behavior: "smooth"});
+//smooth scrolling for anchor tags
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener("click", function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth"
+        });
+    });
 });
