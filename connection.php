@@ -9,6 +9,6 @@ if($connection){
     echo "connected successfully";
 }
 else{
-    echo "error in connection". mysqli_connect_error();
+    echo "error in connection". mysqli_error($connection);
     }
 ?>
