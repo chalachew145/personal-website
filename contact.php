@@ -11,7 +11,7 @@ mysqli_select_db($connection, "My_personal_website");
 $res=mysqli_query($connection, $qry);
 if($res)
 {
-	header("location:index.html");
+	header("location:index.php");
 }
 else{
     echo "error in inserting data".mysqli_error($connection);}
