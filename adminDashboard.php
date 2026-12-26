@@ -52,7 +52,7 @@ $total_messages = $count_row['total'];
             <th>ID</th>
             <th>Visitor Name</th>  
             <th>Email</th>
-            <th>Message<  /  th>
+            <th>Message</th>
             <th>Date</th>
             <th>Action</th>
         </tr>
@@ -62,7 +62,7 @@ $total_messages = $count_row['total'];
         <tr>
             <td><?php echo htmlspecialchars($row['id']); ?></td>
 
-            <td><?php echo htmlspecialchars($row['visitor_name']); ?><   /   td>
+            <td><?php echo htmlspecialchars($row['visitor_name']); ?></td>
 
             <td><?php echo htmlspecialchars($row['visitor_email']); ?></td>
 
